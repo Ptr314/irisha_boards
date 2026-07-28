@@ -5,7 +5,7 @@
 
 ## Плата процессора
 
-<table align="center"><tr><td><img src="images/Irisha_CPU_1.png" height=300></td><td><img src="images/Irisha_CPU_2.png" height=300></td></tr></table>
+<p align="center"><img src="images/Irisha_CPU_1.png" height=300><img src="images/Irisha_CPU_2.png" height=300></p>
 
 * [Документация](SRC/CPU/Outputs)
 
@@ -17,7 +17,7 @@
 
 ## Плата видео и основной памяти
 
-<table align="center"><tr><td><img src="images/Irisha_Video_1.png" height=300></td><td><img src="images/Irisha_Video_2.png" height=300></td></tr></table>
+<p align="center"><img src="images/Irisha_Video_1.png" height=300><img src="images/Irisha_Video_2.png" height=300></p>
 
 * [Документация](SRC/Video/Outputs)
 
@@ -27,7 +27,7 @@
 
 ## Плата контроллера дисковода и дополнительной памяти RTV.070.87
 
-<table align="center"><tr><td><img src="images/Irisha_NGMD-87_1.png" height=300></td><td><img src="images/Irisha_NGMD-87_2.png" height=300></td></tr></table>
+<p align="center"><img src="images/Irisha_NGMD-87_1.png" height=300><img src="images/Irisha_NGMD-87_2.png" height=300></p>
 
 * [Документация](SRC/KNGMD-87/Outputs)
 
