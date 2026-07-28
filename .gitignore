@@ -1,0 +1,18 @@
+.idea/
+3D/
+History/
+docs/
+__Previews/
+SL/
+Project Logs*/
+Status Report.txt
+*.RUL
+*.SchLib
+*.PcbLib
+*.PrjPcb*
+*.SchDoc
+*.PcbDoc
+*.OutJob
+*.BomDoc
+
+
