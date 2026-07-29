@@ -14,5 +14,6 @@ Status Report.txt
 *.PcbDoc
 *.OutJob
 *.BomDoc
+*.PCB*
 
 
